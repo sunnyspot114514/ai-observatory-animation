@@ -4,7 +4,7 @@
 
 **把一个 AI 研究问题做成一场能听懂的动画对话，让每句事实都有出处。**
 
-[看 Skill](SKILL.md) · [看中文示例](references/example.md)
+[B 站 · AI观察室](https://space.bilibili.com/1657848318) · [看 Skill](SKILL.md) · [看中文示例](references/example.md)
 
 ## 开场试播
 
@@ -51,7 +51,7 @@ flowchart LR
 
 ## 来源
 
-来自陈希伟（SUNNY99）的《AI观察室》制作流程，也是 SPAR 中文 AI 安全内容手册里长动画小节的配套材料。
+这是《AI观察室》的动画制作流程，也是 SPAR 中文 AI 安全内容手册里长动画小节的配套材料。
 
 ## 边界
 
