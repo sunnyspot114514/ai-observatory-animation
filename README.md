@@ -4,7 +4,7 @@
 
 **Turn one AI research question into a Mandarin animated scene, with a source behind every factual line.**
 
-[Read the skill](SKILL.md) · [Watch the cold open on paper](#cold-open) · [See the worked example](references/example.md)
+[AI Observatory on Bilibili](https://space.bilibili.com/1657848318) · [Read the skill](SKILL.md) · [Watch the cold open on paper](#cold-open) · [See the worked example](references/example.md)
 
 ## Cold open
 
@@ -49,9 +49,9 @@ flowchart LR
 
 Read the dialogue aloud before doing any animation. Once you have picked the recordings, use their actual durations for subtitles and scene timing. Stable line IDs let you replace one bad take without rerecording the whole episode.
 
-## Credits
+## About the series
 
-Based on Xiwei Chen's production workflow for **AI Observatory (AI观察室)**, shared in the SPAR handbook on Chinese-language AI safety content.
+This skill accompanies the long-animation chapter in the SPAR handbook on Chinese-language AI safety content. It follows the workflow used to make **AI Observatory (AI观察室)**.
 
 ## Limits
 
