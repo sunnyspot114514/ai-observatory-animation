@@ -1,11 +1,58 @@
-# AI Observatory Animation / AI观察室动画创作 Skill
+# AI Observatory Animation
 
-A small, model-agnostic Agent Skill based on the production workflow of **AI Observatory (AI观察室)**. It turns one technical source into a Mandarin explainer opening, a claim-to-source ledger and a production-ready scene manifest. It does not render or publish the video.
+[🇺🇸 English](README.md) | [🇨🇳 中文说明](README.zh-CN.md)
 
-## Start / 怎么用
+**Turn one AI research question into a Mandarin animated scene, with a source behind every factual line.**
 
-Load the `ai-observatory-animation` directory in an Agent Skills-compatible client, or give [SKILL.md](SKILL.md) to an assistant as instructions. Share a primary source, audience, and target length. Start with one scene. See [a worked Mandarin example](references/example.md).
+[Read the skill](SKILL.md) · [Watch the cold open on paper](#cold-open) · [See the worked example](references/example.md)
 
-给 Agent 一份原始材料、目标受众和预期时长。先让它交付一个能试播的场景：封面、开场对白、逐条声明的证据、字幕与画面提示。确认内容后再录音、渲染。
+## Cold open
 
-Built from Xiwei Chen's AI Observatory workflow. This repository contains general instructions and a newly written illustrative example only; it does not distribute original scripts, character art, voice references, or SPAR materials.
+> **Host A:** I say 5%, you say 20%. So you're the pessimist?
+>
+> **Host B:** You said extinction by 2035. I said permanent loss of control by 2100.
+>
+> **Producer, off mic:** Can we put the question on screen before we put the percentage on screen?
+
+*Fictional dialogue and numbers, inspired by an AI Observatory episode on P(doom).*
+
+## What you get
+
+| Output | Use it to |
+| --- | --- |
+| Two cover and opening pairs | Choose a hook and check that the first exchange delivers on it. |
+| Claim-to-source ledger | Track the primary source, locator, qualifier, and verification status for each claim. |
+| Scene manifest | Hand off stable line IDs, dialogue, subtitles, visuals, and source references. |
+| Review checklist | Catch unsupported claims, awkward Mandarin, and illegible mobile graphics before publishing. |
+
+## Quick start
+
+Load the `ai-observatory-animation` folder in an Agent Skills-compatible client, or paste [SKILL.md](SKILL.md) into your assistant of choice. Give it a primary source, an audience, and a target duration. Start with one scene.
+
+```text
+Use the AI Observatory Animation skill. Turn the source below into a
+45-second Mandarin pilot for viewers who follow AI news but don't read papers.
+Give me two cover/opening pairs, a claim ledger, and one scene for two speakers.
+Mark anything you can't verify. Leave audio and timing fields blank.
+Source: <paste a paper, report, or excerpt>
+```
+
+## From paper to preview
+
+```mermaid
+flowchart LR
+    A["One question"] --> B["Source + qualifier"]
+    B --> C["Cover + cold open"]
+    C --> D["Dialogue + visual cues"]
+    D --> E["Human review"]
+```
+
+Read the dialogue aloud before doing any animation. Once you have picked the recordings, use their actual durations for subtitles and scene timing. Stable line IDs let you replace one bad take without rerecording the whole episode.
+
+## Credits
+
+Based on Xiwei Chen's production workflow for **AI Observatory (AI观察室)**, shared in the SPAR handbook on Chinese-language AI safety content.
+
+## Limits
+
+This repository provides instructions and a newly written example. It does not render, fact-check without sources, or publish videos. It contains no original episode scripts, character art, or voice assets.
